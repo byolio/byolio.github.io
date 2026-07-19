@@ -10,6 +10,9 @@ tags:
     - mysql
     - linux
 ---
+
+> 🌐 [中文](https://www.byolio.blog/2024/12/06/MySQLDataDir/) | [English](https://www.byolio.blog/en/2024/12/06/MySQLDataDir/)
+
 > 本文旨在介绍Linux上MySQL关于表的目录结构。
 
 

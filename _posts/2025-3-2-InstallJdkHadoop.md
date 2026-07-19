@@ -10,6 +10,9 @@ tags:
     - linux
     - hadoop
 ---
+
+> 🌐 [中文](https://www.byolio.blog/2025/03/02/InstallJdkHadoop/) | [English](https://www.byolio.blog/en/2025/03/02/InstallJdkHadoop/)
+
 > 本文主要介绍了如何布置hadoop3.x集群的jdk和hadoop依赖
 
 ## 前言
