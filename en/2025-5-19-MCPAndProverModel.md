@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A Brief Discussion -- What are MCP and ProverModel
-subtitle: What are the currently trending MCP and ProverModel?
+subtitle: What are the currently popular MCP and ProverModel?
 date: 2025-5-19
 author: Byolio
 header-img: img/MCPAndProverModel.jpg
@@ -18,35 +18,35 @@ permalink: /en/2025/05/19/MCPAndProverModel/
 > 🌐 [中文](https://www.byolio.blog/2025/05/19/MCPAndProverModel/) | [English](https://www.byolio.blog/en/2025/05/19/MCPAndProverModel/)
 
 ## Introduction
-I've been wanting to write about MCP for a while, but held off due to limited content. Recently, after reviewing materials related to deepseek-prover-v2, I found it very interesting and decided to combine them into this article.
+I have wanted to write about MCP for a long time, but I kept putting it off because there was not enough content. Recently I looked at materials related to deepseek-prover-v2 and found it very interesting, so I combined them into this article.
 
 ## MCP
-MCP (Model Context Protocol) was officially proposed and open-sourced by the AI company Anthropic on `November 25, 2024`. This protocol aims to provide a standardized interface for large language models (such as Claude3.7 sonnect) to connect with and interact with external data sources and tools. It is considered a key milestone in advancing the `AI Agent` revolution due to its ability to call various external tools, enabling the currently popular `AI Agent` models to achieve the following functions:
-1. Dynamic access to files, APIs, and databases
-2. Reading and calling tools or plugins
-3. Interacting with the operating system or browser
+MCP (Model Context Protocol) was officially proposed and open-sourced by the AI company Anthropic on `2024 年 11 月 25 日`. The protocol aims to provide a standardized interface for large language models (such as Claude3.7 sonnect) to connect to and interact with external data sources and tools. Because it can call various external tools, it is considered a key milestone driving the `AI Agent` revolution, helping the currently popular `AI Agent` models achieve the following functions:
+1. Dynamically access files, APIs, and databases
+2. Read and invoke tools or plugins
+3. Interact with the operating system or browser
 
-## The Impact of MCP on the Current AI Landscape
-### 1. Full-Process Automated AI Agents Represented by manus
-ManusAI is a general-purpose autonomous AI Agent launched by the Chinese startup Monica on `March 6, 2025`. It aims to achieve end-to-end automation from user intent to actual execution. Users only need to provide the problem and the necessary materials for the AI, and it will automatically create virtual machines and call various tools in the background to complete the task.
+## MCP's impact on the current AI landscape
+### 1. Fully automated AI Agents represented by manus
+ManusAI is a general-purpose autonomous AI Agent launched by the Chinese startup Monica on `2025 年 3 月 6 日`, aiming to achieve full-process automation from user intent to actual execution. Users only need to provide the question and the materials required by the AI, and it will automatically create a virtual machine in the background and call various tools to complete the task.
 
 ![manus](https://cdn.jsdelivr.net/gh/byolio/tc3@main/img/manus%E4%BD%BF%E7%94%A8.png)
-### 2. Workflow AI Agents Represented by coze
-Coze is a lightweight AI Agent construction platform launched by ByteDance. It uses a "module drag-and-drop + conversation-driven" approach to break down tasks into workflow nodes, allowing users to create AI Agents capable of automatically executing complex tasks without programming.
+### 2. Workflow AI Agents represented by coze
+Coze is a lightweight AI Agent building platform launched by ByteDance. Through "module dragging + conversation-driven" methods, it breaks tasks down into Workflow nodes, allowing users to create AI Agents that can automatically execute complex tasks without programming.
 ![coze](https://cdn.jsdelivr.net/gh/byolio/tc3@main/img/coze.png)
-### 3. IDE AI Agents Represented by Cline
-Cline is a next-generation development assistant AI Agent launched by `Moonshot AI`, embedded in mainstream IDEs. It supports high-level functions such as natural language instruction-driven code refactoring, cross-file debugging, and unit test generation. The underlying architecture of Cline also adopts the MCP protocol, enabling it to call external agents when needed to assist with complex tasks, such as invoking a browser or performance analysis tools, achieving parallel collaboration of multiple agents within the development workflow.
+### 3. IDE AI Agents represented by Cline
+Cline is a new-generation development-assistance AI Agent launched by `Moonshot AI`, embedded in mainstream IDEs, and supports advanced functions such as natural-language instruction-driven code refactoring, cross-file debugging, and unit test generation. Cline is also built on the MCP protocol at its underlying layer and can call external agents when needed to assist with complex tasks, such as calling a browser and calling performance analysis tools, enabling parallel collaboration among multiple agents in the development process.
 ![cline](https://cdn.jsdelivr.net/gh/byolio/tc3@main/img/cline.png)
-### 4. Open-Source Full-Process AI Agents Represented by OpenManus
-OpenManus is an open-source project based on the MCP protocol, driven by community developers. Its goal is to provide a full-process AI Agent system that can run without relying on closed-source services. Similar to ManusAI, OpenManus also supports users starting from natural language input, with the Agent automatically planning tasks, creating execution environments, calling toolchains, and achieving goals. The difference is that OpenManus is completely open-source, allowing users to freely customize its agent behavior, plugin interfaces, and tool-calling logic, greatly promoting the community application and ecosystem development of the MCP protocol.
+### 4. Open-source fully automated AI Agents represented by OpenManus
+OpenManus is an open-source project based on the MCP protocol, driven by community developers. Its goal is to provide a fully automated AI Agent system that can run without relying on closed-source services. Similar to ManusAI, OpenManus also supports users starting from natural language input, with the Agent automatically planning tasks, creating an execution environment, calling the toolchain, and completing the goal. The difference is that OpenManus is completely open source, and users can freely customize its agent behavior, plugin interfaces, and tool invocation logic, greatly promoting the community application and ecosystem development of the MCP protocol.
 ![open manus](https://cdn.jsdelivr.net/gh/byolio/tc3@main/img/openManus.png)
 
 ## ProverModel
-On April 30, 2025, DeepSeek officially released its new-generation mathematical theorem proving model, DeepSeek-Prover-V2, on the AI open-source community HuggingFace. This model is the world's first formal mathematical large model. Its 671B model possesses the most rational mathematical reasoning capability to date. A comparison chart of its reasoning ability against other models is shown below:
+DeepSeek officially released its new-generation mathematical theorem proving model -- DeepSeek-Prover-V2 -- on the AI open-source community HuggingFace on April 30, 2025. This model is the world's first formal mathematics large model, and its 671B model has the most rational mathematical reasoning capability at present. The comparison chart of its reasoning capability with other models is as follows:
 ![Deepseek-prover-V2](https://cdn.jsdelivr.net/gh/byolio/tc3@main/img/Deepseek-prover-V2.png)
 
-## The Impact of ProverModel on the Current AI Landscape
-Unlike current hybrid reasoning models, the data generated by mathematical theorem proving models can serve as excellent rational training data for training other models, accelerating the shift of non-rational models towards rationality, thereby enabling faster progress toward AGI.
+## ProverModel's impact on the current AI landscape
+Unlike current hybrid reasoning models, the data generated by mathematical theorem proving models can serve as excellent rational training data for training other models, accelerating the transition of non-rational models toward rationality and thereby enabling a faster path to AGI.
 
 ## Summary
-MCP and ProverModel are significant innovations in the current AI field and hold great importance for the development of AI.
+MCP and ProverModel are important innovations in the current AI landscape, and they are of great significance to the development of AI.

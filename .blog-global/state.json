@@ -4,127 +4,127 @@
     "_posts/2024-10-11-fib.md": {
       "hash": "271290fe713543ff3c14b766287b0ea17866178aa72ef0e47dd93be2ad86808e",
       "translated": {
-        "en": "756358909dcbde488f1e8e768e7b98afa4da96451fde0bd85d80968132b575cc"
+        "en": "8cdd9c3a3989a161ce503e2d990fa41a506305c1fe715a1fcfe760952de9c838"
       }
     },
     "_posts/2024-10-2-conda.md": {
       "hash": "1fe96283d101ae2d69b962fdf24eacc84dfe8e65fdaa3aaef2d3144ee9135fec",
       "translated": {
-        "en": "e2cc531fc3f98fb00db1b295ceff0addec37addd43aa20fe4bdcb9ebbb631460"
+        "en": "4fc0656a5e39c939dfcfc15cd0d17a06d7f28b06f9130e689af127c22917dfc4"
       }
     },
     "_posts/2024-10-20-recursionToDp.md": {
       "hash": "12b15f1d98bc0d05ed3a6da13afc209282a045be1bb88e4eedc485adfe882b03",
       "translated": {
-        "en": "8ea13407b0302c14b32c9305cc57e6b9e7beae1c44df9a585ded9892dec508d1"
+        "en": "23a00a1d2bc7da9fcd26366b648f5aee1596125fcfccfb3324136a71d963e7fd"
       }
     },
     "_posts/2024-10-27-vps.md": {
       "hash": "ae334802f76152ce26afaa783fc9100916c1105cdac35f80f9d009ca7f5ccabc",
       "translated": {
-        "en": "36a53ef0290584fbb4e7c14dccbad0d10f6324e3a4dbbd1b437056075c1d4156"
+        "en": "1eb70fb902ee19dc7143721ad9b3ecdd3934627d65368d8c5cda5b498b033c29"
       }
     },
     "_posts/2024-10-6-AGI.md": {
       "hash": "32715a5622126349b50d18a2efb06e063ab0a068548e8b2909fb3856d3df7f82",
       "translated": {
-        "en": "f3e498b52d91606119e889e6c6e0a576b7d77ff725badc90c0bace9af0523e85"
+        "en": "832c2420fc5f70b774c4c1c3464dfa3e3c49df6e15f1aa7e0256b3ead83c41b1"
       }
     },
     "_posts/2024-11-14-TuringTest.md": {
       "hash": "0df54de4424c2665d4f5decb835e51aafcb17188db047ed8af99792fabdd549d",
       "translated": {
-        "en": "739807effbf9363ff3c37bbaa7677ee5cc7973da16e2836a2fd5092043d47061"
+        "en": "8a80b772ebb657c783cb8f0acd196eb62148726945b281beb2935c13834c8fad"
       }
     },
     "_posts/2024-11-20-llama3.2.md": {
       "hash": "fd4fe9e189b5caccd4a7d155dae389fc71cd5ae1661fcd69d4de8eff8775070f",
       "translated": {
-        "en": "9deb6a4e00753ade3ed1c6f2140f415e56ad8f2aa44ebc2dbacb24d9f7b3f652"
+        "en": "c6cb4f647ff8f80eedf700c40cc2e54a3ec32ffbe47d319b4dcf98aa42ef4566"
       }
     },
     "_posts/2024-11-23-mysqlOnServer.md": {
       "hash": "4bae6207d63df4bf9c55863cd0aa7e8ee7740f51bface87285bb41e8a6617efe",
       "translated": {
-        "en": "df323bdc164fa5952f5a90bdf5e04e644e81bbbb498a257bac2840b5c070c9ce"
+        "en": "991e19fd6b7b6a22a5be10e3a5d6f2fc6f705d50503f75270d3e554d10b3503b"
       }
     },
     "_posts/2024-11-24-openSourceAI.md": {
       "hash": "00e8c994a9419d7e46bac7b2cf9c65a03e9011e8a8c4ec052589c869ed7cb608",
       "translated": {
-        "en": "320897bd15a689d03ba5fe93a3e860770fe79c320dcc5e14486f040d0801146d"
+        "en": "b45bba0dfa4a9556737f4d12a051909ee87dc3bcef57bfb5c92115c2a98f7720"
       }
     },
     "_posts/2024-11-30-CppReference.md": {
       "hash": "c93ce002e26596f0390eded1f64e21a07d76ff3bc71685f225dd87316fc2189c",
       "translated": {
-        "en": "f00651ee667e34eebb03323bce37aa5a0fddfa33bef4ba2984f1766303dbdff8"
+        "en": "61f62d1ef354d0ef059ccd5fddd6dd790c063177be636055ae991572caabeb46"
       }
     },
     "_posts/2024-11-30-torch.md": {
       "hash": "464ab6c3b5273eab6dacbbf96b7197aa5a98742c4ed4bad6c971e37b4c57683c",
       "translated": {
-        "en": "028234364409f5b9f89c68adbb4332adea131466ef58eb08d6ee413038844ec8"
+        "en": "c43977cdc72827aecd59961f21d9a469a8697b55e64fe6e348497bfc8f973045"
       }
     },
     "_posts/2024-12-14-PyTorchModel.md": {
       "hash": "adba137644040b8b65e4600584332bc954758f5e7634343c3f98e5b90d90e87e",
       "translated": {
-        "en": "4c0181b432e56b5a5d3dac9995091796e5a098fd8e4b0d5c44b8699fd5f58e5a"
+        "en": "0bf0d8bf6d6990e96c022ed80f83e4288577ad36547e7191e84493f83a5167a6"
       }
     },
     "_posts/2024-12-15-cudaPyTorch.md": {
       "hash": "ee43a7ee379a376bc5f440c06214e877bd13941a4c35529ae36e3063f04c8420",
       "translated": {
-        "en": "ad4bf32cbd3d18d224e58717d36fa7e0678238a266f968edcf1af2269bf5901a"
+        "en": "bc56752f7fcd3bdfd9ae2b48fbfdc2efc62f61769962d87f2cf78bd3d8fca466"
       }
     },
     "_posts/2024-12-20-MessageImplementationPrinciple.md": {
       "hash": "609f3cc7bca9a1879d4b37743764d07f4ba3efaf825dd781cc4687e53c8a0871",
       "translated": {
-        "en": "5bb99f976268655f1e08602083d48e583968e00ab4ca9766290aa0061705d223"
+        "en": "1c96fb5822483112d9eec2bba48de512c0d97cf23359fcb2d4662678cc8c8493"
       }
     },
     "_posts/2024-12-3-mysqlCharsetAndCollation.md": {
       "hash": "1b42b3bd7d58773fd62d0003f5f3f4101353e5d20c3bb84ab2877b23a1abc183",
       "translated": {
-        "en": "01a75d3846701ac0df2c9986f19c524be2ea91d9e2d43274a14f1c6ddb9048b5"
+        "en": "39ede0393d20faab2aaa87764744be502eba8f8eb2df4399f825c9cf6b1d88ca"
       }
     },
     "_posts/2024-12-3-RocketMQqueue.md": {
       "hash": "cbfcf726da5b01aaf0c46e1613b9c3c24ce13970db620991c3feb0abf9260fc5",
       "translated": {
-        "en": "f2b1924788057932c9a827c7a834fe5a609a605226c18150baabf196714d99dd"
+        "en": "ab5153b4782bd49741c42d03a1584ed53890b306005ca2e7c47592e8055f0c02"
       }
     },
     "_posts/2024-12-5-arrSum.md": {
       "hash": "9edb844724338e1ae17648ca43f6049c3054e528678a5a60587c7232d19e5e50",
       "translated": {
-        "en": "86d59bbb65394b506d2e2f647ec15b502e33182470bc45b8fe229ae202b4d6e2"
+        "en": "0b692dc6482969793b0ab8160704295f9c5163500ac6d7cc58714d74efb06ece"
       }
     },
     "_posts/2024-12-6-MySQLDataDir.md": {
       "hash": "560b61d1db0d1a4152061fff1efe75954d0c1ebc61e8d405db04e6de371922d9",
       "translated": {
-        "en": "acee53f52379d010c87eeec7c4df025f0da9f1b2ef5f8a36dc1745d87a2c18cd"
+        "en": "a73485f72cdc11b5cc38dd952d87c161d6bc5751dead382c1f479ab2b3a8dd68"
       }
     },
     "_posts/2024-12-7-RocketMQNameSrv.md": {
       "hash": "91058145b960e6bd473c3b49e5a246250679c838261166ba08a7319186244582",
       "translated": {
-        "en": "e454b7a921a249ea782d48ce7a8b3283d8e030fb62d037be54e965d524834c9b"
+        "en": "92d12e2a5cfcfc843dfd4d390a18e4eb4a6c7dd17cb793d1a5047439e26b1c09"
       }
     },
     "_posts/2025-1-1-AI2024.md": {
       "hash": "f173ab6fcd63e2cb860aa06647c4989e77d162d42e5a09a612735adb3bbcbf4e",
       "translated": {
-        "en": "b95119c827358fcd31c08c49c0d27812e36e828567a0be6203424796f5c729c3"
+        "en": "d73129ed4cd17625f2cc8dac6b69b078985a45cb7b017d9c26e4d188f9e057d0"
       }
     },
     "_posts/2025-1-17-ubuntuInstall.md": {
       "hash": "d4262cc4d0f63c0d3ffd5fa6bd15a7f591eb095d98eeb5fd49719402a98cce73",
       "translated": {
-        "en": "74cbe9d89c0768449eef0e1c03928d0a51e6c84ff241f2c76c537e3068130159"
+        "en": "cb21f8532b5189a42ec7e5f07548791561bc78fabbbbdb860a52f796f21db203"
       }
     },
     "_posts/2025-1-2-MySQLIndex.md": {
@@ -136,143 +136,151 @@
     "_posts/2025-1-24-oneToTwoOptimize.md": {
       "hash": "9908007c0f7dc7ec62d1aa1e742d8c9cd7e34504324faf442c2421dbe485cf7f",
       "translated": {
-        "en": "fd497d7e1b2eebc247fd35986546fb35444edc96c912dec8338742fe40e39078"
+        "en": "4d3a0358e4c620d499179bed24de1950c0b38a98517e233913a932814cd385c9"
       }
     },
     "_posts/2025-1-25-MultipleBag.md": {
       "hash": "f8a2f97654f77ba582673e70954b14f5ddd0906d60bad294dee40a15f1a50f47",
       "translated": {
-        "en": "af5910f1e4f39e9f13ad3a9e1ddc7464a14931b55499982f6c1b9b7f85262a81"
+        "en": "b2cb63b5f59aae96b4ae9ba6747dd171684900af8bbb8b753b91840dc9d88068"
       }
     },
     "_posts/2025-1-28-DockerDeepseekR1.md": {
       "hash": "441105caaf24e026232da64753d97c1f24a853262f319ca00d51261d05470806",
       "translated": {
-        "en": "bcfdd00b6f44666b5f37df73e5778bf6025adc6f892022ab03946e58818a3fb8"
+        "en": "8da03fffc12f5c065d12e780f9a21f0708eba789c28f7453989ebece58f4dd13"
       }
     },
     "_posts/2025-10-31-fastPower.md": {
       "hash": "e20a99722dff684b5e2e40c896dbe4f1b52791ea3adb9ac7d2e641ec3e82a162",
       "translated": {
-        "en": "82efb5cc1a9d24ced12b42f6bf11f7acba646b373899bc5abeecc761cc59c520"
+        "en": "53ceefe84133f66cb24689d97836752971f5c82c8995cfb6c47e9d5774cbd644"
       }
     },
     "_posts/2025-12-14-AndroidWithAI.md": {
       "hash": "a69bdd884305420a44283f6ca008feaccc30d68fe447aee5667befbb65ca31b0",
       "translated": {
-        "en": "4bcd29d63feff14e1cc0cd5ab846ac8731c95dfa3816ae017b46a3b55ba87174"
+        "en": "87b92992a63f4ed5ac62d0806d0ca9f6f873fcd855a8bccc0fbc5cb0b2ba76be"
       }
     },
     "_posts/2025-2-23-hadoopdeploy.md": {
       "hash": "7e5610d8a958d9a5c3d5f97f75fa9e9fcb370ff8ac5366a36119a5244f4b505d",
       "translated": {
-        "en": "a86600508640f3ecfcba283a7a15c394a94eb495e4109ac7c74b02061970bd21"
+        "en": "1191da2b0163fbaba3ca77d5816d3be6ecbec68fd9e68b41b011f32ac8e2d1cd"
       }
     },
     "_posts/2025-3-12-hadoopCopy.md": {
       "hash": "5926fb0936d7cde9196fe9cb93157f21f5eab78492408e8649c7ace0167b00dd",
       "translated": {
-        "en": "6b5a92d4d3dea6b48f36e4f9f6132951b24db4b2f77624a546a8616cdf0a23ed"
+        "en": "ccbe8969ff31014b1b973a7a41930657f8abcae1feafdf54588be6df671829cd"
       }
     },
     "_posts/2025-3-16-hadoopExtend.md": {
       "hash": "dc21fa43da39b451fbd7e583f0cb5bf551cf38d39a69d91f4b2a33a31edf28eb",
       "translated": {
-        "en": "22c12c070ec6ab0a17d1527b34feb30d955007d9b37ee0bbc6cc644638750273"
+        "en": "4a04211c55ea54181aede534f591e25242ba3e0c3679e666da5edd13134a3c2f"
       }
     },
     "_posts/2025-3-2-InstallJdkHadoop.md": {
       "hash": "419d0ea968f63a56da1b62169f7f90242e4d8433c4c5aca309ae0da23f1eb763",
       "translated": {
-        "en": "7d685ffea3cd49f855caf88462960ec16d98e66d8c6029270ffcff3d32c81653"
+        "en": "cd2bc19f89c2c81d774bc88325ed8bd123dbd0a54c09de174753c125f9b6df7d"
       }
     },
     "_posts/2025-3-23-hadoopConf.md": {
       "hash": "3499dd56e2ffac8761630583585f732b5d499e9376758ddc5b848befbee97561",
       "translated": {
-        "en": "99a985229793d737454dc6bc0b30b066bdffc0d358c536da9f73a38702f676cb"
+        "en": "37280a1c86f22841a602bd42b5dd1d3a27dbf993e645d5ccea391dca97fae88e"
       }
     },
     "_posts/2025-3-30-hadoopStart.md": {
       "hash": "e610237584bd19b602c785a26933112a4a676ac94c5c1e368472a4a06078fd22",
       "translated": {
-        "en": "a8a03bfee9b0e1314a6628a0483512c3049a6633506fc8c825985620dafad208"
+        "en": "1045ed9c564ff3c61ea0584e51ff883ac5bb82785c7af832dfd96b10f2acbcb0"
       }
     },
     "_posts/2025-3-9-deployOpenManus.md": {
       "hash": "8aad165e8b1bb694caa7fa27064d7e3696dd138373154ee04f575af3f9ead952",
       "translated": {
-        "en": "62b9d700797496b341a6179d56a4728fb617cf4c209131d953b7be84ebeb0895"
+        "en": "55d2352c134b62dfa9b439ca5b6adc882c916d3031d447796c4ec005c7100d20"
       }
     },
     "_posts/2025-4-20-deployIndexTTS.md": {
       "hash": "0ee4c3418d32d01242fa1969ab88cef32ed44a8a46ffaff9cdc77539610bc1e2",
       "translated": {
-        "en": "349f2a17e3c2cb0cea1bf4863198a5008ee3713137d683a3783b7b3f54410a4d"
+        "en": "f41405671746789d6159525d46c147d46b493530724dc1dbfe052cdceda3a8c4"
       }
     },
     "_posts/2025-4-26-hadoopMapReduce.md": {
       "hash": "3b82884b7ca663701463944630fe6380996a7cc3cdb1db26b45982b237225ed4",
       "translated": {
-        "en": "353f88f72430b7d3649e8b34d15a1ed2c1a59aef56c15e1d8aaa77ef3e26a961"
+        "en": "19a98a3e266029d4e089fd9197d22ae16fe618bddd537d57df18e0cb4f6646b7"
       }
     },
     "_posts/2025-5-10-zeroCopyAndFilePreheating.md": {
       "hash": "61a4e88eb67ad1cd4b9689559981505f5249e054417b8a2f34be20a6752d5a2c",
       "translated": {
-        "en": "b973b23aa1817ac162af361f1e0de77d4b332addf91ce1cc6a84502be42dca69"
+        "en": "6bc0cbb4d14ef06d496ff30a12b359207bb4b1a82f4929c6468f3fd48a93ca2f"
       }
     },
     "_posts/2025-5-19-MCPAndProverModel.md": {
       "hash": "f444451192e4218163186d7dbcc2d657d1eb50a22358b9b47c6d7ba28b83cf25",
       "translated": {
-        "en": "bd757f8fac8fd64495cb9868925556de6408965d997db7a17fbbf47bbdc10bb3"
+        "en": "0db1c7759b0994e524820a032742538addf118a8d2c4da8b5c8a576c4a9cf099"
       }
     },
     "_posts/2025-6-20-KMP.md": {
       "hash": "d764ac7c3bdba2515dbe7674bb1f9034530e897f5c10026590016bbfbd95e773",
       "translated": {
-        "en": "0bb1b15005bf7d6975890f81002188bebca59bb20c18d71047d705157a42af66"
+        "en": "24580430926394cbebcedc8ffec8dac7da742d238af8da4273aee43d7027a561"
       }
     },
     "_posts/2025-9-19-java25.md": {
       "hash": "00ba2886e9b2b873e0d78aa23b249b3777b81802dd3419b9f2881e5f8b7ec7f2",
       "translated": {
-        "en": "c51e0c9a8ba081213a725f896a6888c2bec5bb125c328e496e88e96b98425396"
+        "en": "5734859d3085855d69389e18c697d1b0a6c9061a0a95c6af78f29654005951f6"
       }
     },
     "_posts/2025-9-21-SumIsK.md": {
       "hash": "0e378eff8c5115a38fe0ad81e8267f147d830dc5d97874c59d9c018b287773b0",
       "translated": {
-        "en": "4cea70f95148598fbc263323d594edbc2870de7cef22d0ae6f5a26a2c67679e7"
+        "en": "58fb89d7edc5c9ff57572178745ca74d2813579dc7ca8b55f44f1434baf1f44d"
       }
     },
     "_posts/2026-1-15-2025AISummary.md": {
       "hash": "7be1a1f7f463a4fa6ecb97d55f54b64d867e732b00f898387e2eac3865156ae4",
       "translated": {
-        "en": "6640517135e1c6ff94fd6b5c94d622bcb337c62c0b7ab68d74f40642bd46aa6c"
+        "en": "fce945ef8a71e92db32e7cdfa6155552fa38295648768167e2a883385756c754"
       }
     },
     "_posts/2026-3-12-WorkBuddyAndQQ.md": {
       "hash": "bfcc3f82c88cd70f2c97bae2b5a03bd0deb1f4919a768e434171b8216ba2021a",
       "translated": {
-        "en": "9a9ba1eb83ecebc68cfdfa749a38529612cef6f32836079b0c33c245f07cb7a9"
+        "en": "ae3a101769cf7bd3479e0168ce69e05cfc599efe7050cc6fcb1ac9310d9fb3fe"
       }
     },
     "_posts/2026-5-10-makeAgent.md": {
-      "hash": "04d88855676a82a34be6e037bf317f9c69f3658550740e185c1db900020a4c58",
-      "translated": {}
+      "hash": "cec4ae5324caf3468a49981f2e7396b81c739d53dabf3b7aebbad9176a54abfe",
+      "translated": {
+        "en": "bee85f7d7febd339c9ec257b4feed346f2cff237d739fbccd4790818f18b7092"
+      }
     },
     "_posts/2026-6-18-Disruptor.md": {
       "hash": "e4523590e31e250eb01274b4cc90b8da1faf9b12b8b2c47378671f6459d78cb2",
       "translated": {
-        "en": "2de1c21a141bc9ea38e62353e6d235389a370e3266518042c3086be2981971ca"
+        "en": "9ff29ff3ae7642c2c34a054cd9b6e23c11a83ceb8c2f888374fafc21793f1588"
       }
     },
     "_posts/2026-6-23-DDD.md": {
       "hash": "cf76ec45fd5fd07460f8837b03585b1050e5eb3995aa8e8e2085a366882aaeb5",
       "translated": {
-        "en": "6dcab0cd76b8e769f4d459b952769e524fd845e162d15dae5aa2867abf61aeb4"
+        "en": "a3e1f54fb4472581e33fd59dcf41ec688df15ccf06c4e9c23d89c10e64784110"
+      }
+    },
+    "_posts/2026-12-21-AI2026.md": {
+      "hash": "39f61f5a935ccb7d2ac8fb448bca035717cda258374677ee3526bb2383fdd366",
+      "translated": {
+        "en": "0c01cbabc19ce0f849362f7f4655e3405d97336c1f3ce4a9489dd74cfa3a7cf7"
       }
     }
   }

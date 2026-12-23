@@ -16,39 +16,39 @@ permalink: /en/2024/11/30/CppReference/
 
 > 🌐 [中文](https://www.byolio.blog/2024/11/30/CppReference/) | [English](https://www.byolio.blog/en/2024/11/30/CppReference/)
 
-> What are lvalues and rvalues, referencing the differences between C++ lvalue and rvalue references
+> What are lvalues and rvalues? Referencing the differences between C++ lvalue and rvalue references
 
 ## Differences Between Lvalues and Rvalues
 An lvalue is an expression that can appear on the left side of an assignment statement, while an rvalue is an expression that can only appear on the right side of an assignment statement.
 ```c++
-a = 10; // 10 is an rvalue, a is an lvalue
+a = 10; // 10是右值，a是左值
 vector<int> v;
-v = vector<int>(10, 0); // vector<int>(10, 0) is an rvalue, v is an lvalue
+v = vector<int>(10, 0); // vector<int>(10, 0)是右值，v是左值
 ```
-Simply put, lvalues can be assigned to, while rvalues cannot be assigned to (i.e., the left side of = is an lvalue, the right side is an rvalue).
+Simply put, an lvalue can be assigned to, while an rvalue cannot be assigned to (that is, the left side of = is an lvalue, and the right side of = is an rvalue).
 
-## Differences Between Lvalue References and Rvalue References (Rvalue references were introduced in C++11)
-Understanding the difference between lvalues and rvalues, we can now explore the differences between lvalue references and rvalue references. As the names suggest, an lvalue reference binds to an lvalue, while an rvalue reference binds to an rvalue. \
-The syntax for lvalue references: `type&`, and for rvalue references: `type&&`. Examples are as follows:
+## Differences Between Lvalue References and Rvalue References (Rvalue References Were Introduced in C++11)
+Now that we understand the difference between lvalues and rvalues, we can look at the difference between lvalue references and rvalue references. As the name suggests, an lvalue reference is a reference bound to an lvalue, and an rvalue reference is a reference bound to an rvalue. \
+The syntax for an lvalue reference is `类型&`, and the syntax for an rvalue reference is `类型&&`. Examples are as follows:
 ```c++
-int a = 10;      // assignment
-int &b = a;      // lvalue reference
-int &&c = 10;    // rvalue reference
+int a = 10;      // 赋值
+int &b = a;      // 左值引用
+int &&c = 10;    // 右值引用
 
-vector<int> v = vector<int>(10, 0);    // assignment
-vector<int> &v1 = v;                   // lvalue reference
-vector<int> &&v2 = vector<int>(10, 0); // rvalue reference
+vector<int> v = vector<int>(10, 0);    // 赋值
+vector<int> &v1 = v;                   // 左值引用
+vector<int> &&v2 = vector<int>(10, 0); // 右值引用
 ```
 
-## Differences Between const Lvalue References and const Rvalue References
-The difference between const lvalue references and rvalue references is that const lvalue references can bind to rvalues, while const rvalue references cannot bind to lvalues.
+## Difference Between const Lvalue References and const Rvalue References
+The difference between const lvalue references and const rvalue references is that a const lvalue reference can bind to an rvalue, while a const rvalue reference cannot bind to an lvalue.
 ```c++
 int a = 10;
-const int&& b = a;  // error
-const int& c = a;   // lvalue
-const int& d = 10;  // rvalue
+const int&& b = a;  // 错误
+const int& c = a;   // 左值
+const int& d = 10;  // 右值
 ```
 
 ## Summary
-1. The difference between lvalue references and rvalue references is that lvalue references can bind to lvalues, while rvalue references can bind to rvalues.
-2. The difference between const lvalue references and rvalue references is that const lvalue references can bind to rvalues, while const rvalue references cannot bind to lvalues.
+1. The difference between lvalue references and rvalue references is that an lvalue reference can bind to an lvalue, while an rvalue reference can bind to an rvalue.
+2. The difference between const lvalue references and const rvalue references is that a const lvalue reference can bind to an rvalue, while a const rvalue reference cannot bind to an lvalue.

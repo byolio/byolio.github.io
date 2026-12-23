@@ -1,7 +1,7 @@
 ---
 layout: post
 title: From Recursion to DP
-subtitle: A Simple Discussion on the Thought Process of DP Implementation
+subtitle: A casual chat about the thought process behind implementing DP
 date: 2024-10-20T00:00:00.000Z
 author: Byolio
 header-img: img/post_bg_recursionToDp.jpg
@@ -20,19 +20,19 @@ permalink: /en/2024/10/20/recursionToDp/
 
 > Let's step into the world of DP
 
-Chapter test link:  \
+The test link for this chapter:  \
 [https://leetcode.cn/problems/minimum-path-sum/description/](https://leetcode.cn/problems/minimum-path-sum/description/)  
 
 ## What is DP
-`dp` stands for `Dynamic Programming`, which is translated into Chinese as `动态规划`. Its core idea is to decompose the original problem into a series of overlapping subproblems, solve these subproblems step by step, and store their results to avoid redundant calculations, thereby improving algorithm efficiency. Essentially, it is an algorithmic concept that trades `space for time`. 
+`dp` stands for `Dynamic Programming`, translated into Chinese as `动态规划`. Its core idea is to break the original problem down into a series of overlapping subproblems, solve these subproblems step by step, and store their results to avoid repeated computation and improve algorithm efficiency. In essence, it is an algorithmic mindset of `trading space for time`. 
 
-## The Correct Path to DP Implementation
-Many people immediately think of concepts like `overlapping subproblems`, `optimal substructure`, and `no aftereffects` when they encounter `dp`. While these are important, they are not very helpful when we are just starting to learn. \
-The real learning and implementation path for `dp` should start from the most familiar `recursion` and progress towards `dp`. \
-Below, I will demonstrate the complete implementation thought process from `recursion` to `dp`, using a `two-dimensional dp` problem from `leetcode` as an example:
+## The Correct Implementation Path for DP
+Many people, as soon as they see `dp`, think of concepts like `overlapping subproblems`, `optimal substructure`, and `no aftereffect`. Although these are very important, they don't actually help much when we are just starting to learn. \
+The real learning path for `dp` should start from the `recursion` we are most familiar with and move toward `dp`. \
+Below I will show the complete implementation approach from `recursion` to `dp`, using a 2D `dp` problem from `leetcode` as an example:
 
-*1. Start with Recursive Implementation* \
-This is a very simple recursive implementation. I'll directly provide the code here:
+*1. Start with the initial recursive implementation* \
+This is a very simple recursive implementation; I'll go straight to the code:
 ```c++
 #include<climits>
 #include<algorithm>
@@ -40,7 +40,7 @@ This is a very simple recursive implementation. I'll directly provide the code h
 class Solution {
 public:
     int n, m;
-    // Push back from the endpoint
+    // Work backwards from the destination
     int f(vector<vector<int>>& grid, int i, int j)
     {
         if (i == 0 && j == 0) return grid[0][0];
@@ -65,16 +65,16 @@ public:
 ```
 ![recursion](https://cdn.jsdelivr.net/gh/byolio/mytc@main/img/recursion.png)
 
-We can see the design idea is correct, but the execution speed is very slow, so we need to optimize it with `dp`.\
+As you can see, the design approach is fine, but the execution speed is very slow, so we need to optimize it with `dp`.\
 \
-*2. Implement `dp` with `Memoization Search`* \
-I decided to use a `two-dimensional dp array` for dynamic programming during `recursion`, caching results for each grid, and using `memoization search` to avoid redundant calculations.
+*2. Implement `dp` using `memoized search`* \
+I decided to use a `2D dp array` for dynamic programming during `recursion`, caching the result for each cell, and using `memoized search` to avoid repeated computation.
 ```c++
 #include<algorithm>
 #include<climits>
 class Solution {
 public:
-    // Memoization search
+    // Memoized search
     vector<vector<int>> dp;
     int n, m;
     int f(vector<vector<int>>& grid, int i, int j)
@@ -90,7 +90,7 @@ public:
         }
         else
         {
-            int up = INT_MAX, left = INT_MAX;   // Ensure one side is valid when the other is invalid
+            int up = INT_MAX, left = INT_MAX;   // Ensure that when one side is invalid, the other side is valid
             if(i - 1 >= 0) 
             { up = f(grid, i - 1, j); }
             if(j - 1 >= 0)  
@@ -109,12 +109,12 @@ public:
 };
 ```
 
-![Memoization Search](https://cdn.jsdelivr.net/gh/byolio/mytc@main/img/post-dp-1.png)
+![Memoized search](https://cdn.jsdelivr.net/gh/byolio/mytc@main/img/post-dp-1.png)
 
-We can see the execution speed has improved significantly, but each `recursive` call incurs function call overhead, including parameter passing, stack operations, etc. Therefore, we need to continue optimizing.\
+As you can see, the execution speed is much faster, but each `recursive` call incurs function-call overhead, including parameter passing, stack operations, and so on, so we need to keep optimizing.\
 \
-*3. Implement `dp` with `Strict Position Dependency`* \
-Based on the above `dp` implementation idea, we can find that `dp[i][j]` only depends on `dp[i-1][j]` and `dp[i][j-1]`. Therefore, we can relate these `dp` positions and then use `for` loops to implement `dp`.
+*3. Implement `dp` with `strict positional dependency`* \
+Based on the `dp` implementation approach above, we can see that `dp[i][j]` only depends on `dp[i-1][j]` and `dp[i][j-1]`, so we can associate these `dp` positions and then use `for` loops to implement `dp`.
 The code is as follows:
 ```c++
 #include<algorithm>
@@ -136,8 +136,8 @@ public:
         {
             for(int j = m - 1; j >= 0; --j)
             {
-                if(i - 1 >= 0) dp[i - 1][j] = min(dp[i - 1][j], dp[i][j] + grid[i - 1][j]);  // Move up
-                if(j - 1 >= 0) dp[i][j - 1] = min(dp[i][j - 1], dp[i][j] + grid[i][j - 1]);  // Move left
+                if(i - 1 >= 0) dp[i - 1][j] = min(dp[i - 1][j], dp[i][j] + grid[i - 1][j]);  // Up
+                if(j - 1 >= 0) dp[i][j - 1] = min(dp[i][j - 1], dp[i][j] + grid[i][j - 1]);  // Left
             }
         }
         return dp[0][0];
@@ -145,14 +145,14 @@ public:
 };
 ```
 
-![Strict Position Dependency](https://cdn.jsdelivr.net/gh/byolio/mytc@main/img/post-dp-3.png) 
+![Strict positional dependency](https://cdn.jsdelivr.net/gh/byolio/mytc@main/img/post-dp-3.png) 
 
-We can see the code becomes more concise and efficient after using `strict position dependency`, but its memory consumption is still high, so we can proceed to the next optimization.\
+As you can see, the code using `strict positional dependency` becomes simpler and more efficient, but its memory consumption is still too high, so we can proceed to the next optimization\
 \
-*4. Implement Space-Optimized `dp`* \
-In the above code, we will find that `dp` only uses `dp[i-1][j]` and `dp[i][j-1]` in the later process. Therefore, we can use two `one-dimensional dp arrays` to replace the `two-dimensional dp array`, achieving space optimization.
+*4. Implement `dp` with space optimization* \
+We can notice in the above code that later on, dp only uses `dp[i-1][j]` and `dp[i][j-1]`, so we can use two `1D dp arrays` instead of a `2D dp array` to achieve space optimization.
 ```c++
-// Use two dp arrays to roll the two-dimensional dp, achieving space compression
+// Use two dp arrays to roll the 2D dp and compress space
 #include<algorithm>
 #include<climits>
 class Solution {
@@ -190,9 +190,9 @@ public:
 
 ![post-dp-4](https://cdn.jsdelivr.net/gh/byolio/mytc@main/img/post-dp-4.png)
 
-We can see the space-optimized code consumes less storage and also saves memory consumption.
+As you can see, the space-optimized code consumes less storage and also saves memory.
 
 ## Summary
-From `recursion` to `dp`, I believe this is the most authentic implementation thought process for `dp`. Actually, the implementation idea of `dp` is not difficult, but to truly master it, one needs to think more, summarize more, and practice more.
+From `recursion` to `dp`, I believe this is the most authentic implementation approach for `dp`. In fact, the implementation approach of `dp` is not difficult, but to truly master the implementation approach of `dp`, you still need to think more, summarize more, and practice more.
 
 
